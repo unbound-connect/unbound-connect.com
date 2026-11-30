@@ -4,194 +4,660 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Unbound Connect</title>
+    <title>Unbound Connect — Offshore Staffing &amp; Workforce Solutions</title>
+    <meta name="description"
+        content="Unbound Connect OPC Private Limited provides offshore staffing, dedicated teams, payroll, and workforce solutions for global life sciences, pharma, CSV, CSA, and validation projects from Hyderabad, India.">
+    <meta property="og:title" content="Unbound Connect — Connecting Tech with Talent">
+    <meta property="og:description"
+        content="Specialized offshore workforce solutions for life sciences, pharma, validation (CQV/CSV/CSA), and technical projects worldwide.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unbound-connect.com">
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body id="top">
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-    <header>
-        <div class="logo-section">
-            <img src="images/logo.png" alt="Unbound Connect Logo">
-            <div class="brand-text">
-                <h1>Unbound Connect</h1>
-                <p>Connecting Tech with Talent</p>
-            </div>
+    <header class="site-header" id="siteHeader">
+        <div class="header-inner">
+            <a href="#top" class="logo-section" aria-label="Unbound Connect Home">
+                <div class="logo-badge">
+                    <img src="images/logo.png" alt="Unbound Connect Logo">
+                </div>
+                <div class="brand-text">
+                    <span class="brand-name">Unbound Connect</span>
+                    <span class="brand-tagline">Connecting Tech with Talent</span>
+                </div>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false"
+                aria-controls="navMenu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <nav id="navMenu" aria-label="Primary Navigation">
+                <a href="#top" class="nav-link active" data-section="top">Home</a>
+                <a href="#about" class="nav-link" data-section="about">About</a>
+                <a href="#services" class="nav-link" data-section="services">Services</a>
+                <a href="#expertise" class="nav-link" data-section="expertise">Expertise</a>
+                <a href="#builder" class="nav-link" data-section="builder">Team Builder</a>
+                <a href="#careers" class="nav-link" data-section="careers">Careers</a>
+                <a href="#contact" class="nav-cta">Contact Us</a>
+            </nav>
         </div>
-
-        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
-        </button>
-
-        <nav id="navMenu">
-            <a href="#top">Home</a>
-            <a href="#about">About</a>
-            <a href="#services">Services</a>
-            <a href="#careers">Careers</a>
-            <a href="#contact">Contact</a>
-        </nav>
     </header>
 
     <main>
+        <!-- Interactive Hero Section -->
+        <section class="hero" aria-labelledby="heroHeading">
+            <canvas id="networkCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+            <div class="hero-glow" aria-hidden="true"></div>
 
-        <section class="hero">
-            <div class="hero-content">
-                <h2>Offshore Staffing & Workforce Solutions for Global Projects</h2>
-                <p>
-                    We help organizations build reliable offshore teams by managing hiring,
-                    payroll, and workforce operations for life sciences, pharma, validation,
-                    and technical projects worldwide.
-                </p>
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="hero-pill">
+                        <span class="pulse-dot" aria-hidden="true"></span>
+                        <span>Hyderabad Hub &rarr; Global Life Sciences &amp; Tech Delivery</span>
+                    </div>
 
-                <a href="#" class="hero-button">Contact Us</a>
+                    <h1 id="heroHeading">
+                        Offshore Staffing &amp; <span class="text-gradient">Workforce Solutions</span> for Global Projects
+                    </h1>
+
+                    <p class="hero-lead">
+                        We help organizations build reliable offshore teams by managing hiring,
+                        payroll, and workforce operations for life sciences, pharma, validation,
+                        and technical projects worldwide.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#builder" class="btn btn-primary">
+                            <span>Build Your Offshore Team</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M5 12h14" />
+                                <path d="m12 5 7 7-7 7" />
+                            </svg>
+                        </a>
+                        <a href="#contact" class="btn btn-ghost">Contact Us</a>
+                    </div>
+
+                    <div class="hero-tags" aria-label="Core Focus Areas">
+                        <a href="#expertise" class="hero-tag" data-domain-jump="validation">Validation &amp; CQV</a>
+                        <a href="#expertise" class="hero-tag" data-domain-jump="csv">CSV</a>
+                        <a href="#expertise" class="hero-tag" data-domain-jump="csa">CSA</a>
+                        <a href="#expertise" class="hero-tag" data-domain-jump="pharma">Pharma Operations</a>
+                        <a href="#expertise" class="hero-tag" data-domain-jump="digital">Digital Transformation</a>
+                    </div>
+                </div>
+
+                <!-- Interactive Quick-Preview Console in Hero -->
+                <aside class="hero-console" aria-label="Interactive Workforce Model Preview">
+                    <div class="console-header">
+                        <div class="console-dots" aria-hidden="true">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <span class="console-title">engagement-lifecycle.live</span>
+                        <span class="console-status">Ready</span>
+                    </div>
+
+                    <div class="console-tabs" role="tablist" aria-label="Preview Focus">
+                        <button type="button" class="console-tab active" role="tab" aria-selected="true"
+                            data-preview="life-sciences">Life Sciences</button>
+                        <button type="button" class="console-tab" role="tab" aria-selected="false"
+                            data-preview="team-ops">Offshore Ops</button>
+                        <button type="button" class="console-tab" role="tab" aria-selected="false"
+                            data-preview="compliance">Compliance</button>
+                    </div>
+
+                    <div class="console-body" id="heroConsoleBody" aria-live="polite">
+                        <!-- Populated & updated dynamically by script.js -->
+                    </div>
+                </aside>
             </div>
         </section>
 
-        <section id="about" class="about">
+        <!-- About & Interactive Lifecycle Section -->
+        <section id="about" class="section about-section reveal">
             <div class="container">
-                <h2>About Us</h2>
-                <p>
-                    Unbound Connect OPC Private Limited is a specialized offshore workforce
-                    solutions company based in Hyderabad, India.
-                </p>
+                <div class="section-header">
+                    <span class="eyebrow">About Us</span>
+                    <h2>End-to-End Offshore Workforce Ownership</h2>
+                    <p class="section-subtitle">
+                        Unbound Connect OPC Private Limited is a specialized offshore workforce solutions company
+                        based in Hyderabad, India. We simplify global hiring by managing the complete offshore
+                        engagement lifecycle—from talent sourcing and recruitment to payroll, compliance, and
+                        ongoing workforce support.
+                    </p>
+                </div>
 
-                <p>
-                    We simplify global hiring by managing the complete offshore engagement
-                    lifecycle—from talent sourcing and recruitment to payroll, compliance,
-                    and ongoing workforce support.
-                </p>
+                <div class="lifecycle-shell">
+                    <div class="lifecycle-steps" role="tablist" aria-label="Offshore Engagement Lifecycle Stages">
+                        <button type="button" class="lifecycle-step active" role="tab" aria-selected="true"
+                            data-stage="0">
+                            <span class="step-num">01</span>
+                            <span class="step-info">
+                                <strong>Talent Sourcing</strong>
+                                <small>Domain-vetted recruitment</small>
+                            </span>
+                        </button>
+                        <button type="button" class="lifecycle-step" role="tab" aria-selected="false" data-stage="1">
+                            <span class="step-num">02</span>
+                            <span class="step-info">
+                                <strong>Team Setup &amp; Onboarding</strong>
+                                <small>Contracts &amp; readiness</small>
+                            </span>
+                        </button>
+                        <button type="button" class="lifecycle-step" role="tab" aria-selected="false" data-stage="2">
+                            <span class="step-num">03</span>
+                            <span class="step-info">
+                                <strong>Payroll &amp; Compliance</strong>
+                                <small>Local HR administration</small>
+                            </span>
+                        </button>
+                        <button type="button" class="lifecycle-step" role="tab" aria-selected="false" data-stage="3">
+                            <span class="step-num">04</span>
+                            <span class="step-info">
+                                <strong>Ongoing Support</strong>
+                                <small>Retention &amp; flexible scaling</small>
+                            </span>
+                        </button>
+                    </div>
+
+                    <div class="lifecycle-detail" id="lifecycleDetail" aria-live="polite">
+                        <!-- Rendered dynamically -->
+                    </div>
+                </div>
             </div>
         </section>
 
-        <section id="services" class="services">
+        <!-- Interactive Services Section -->
+        <section id="services" class="section services-section reveal">
             <div class="container">
-                <h2>Our Services</h2>
+                <div class="section-header">
+                    <span class="eyebrow">Our Services</span>
+                    <h2>Flexible Offshore Workforce Models</h2>
+                    <p class="section-subtitle">
+                        Explore each service card to inspect how we structure hiring, operations, and delivery,
+                        or select a model directly for your inquiry.
+                    </p>
+                </div>
 
                 <div class="services-grid">
-
-                    <article class="service-card">
-                        <h3>Talent Sourcing & Recruitment</h3>
-                        <p>Finding highly qualified professionals aligned with your technical and project requirements.
-                        </p>
+                    <article class="service-card spotlight-card" data-service="Talent Sourcing & Recruitment">
+                        <div class="service-top">
+                            <div class="service-icon" aria-hidden="true">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="11" cy="11" r="8" />
+                                    <path d="m21 21-4.3-4.3" />
+                                    <path d="M11 8v6" />
+                                    <path d="M8 11h6" />
+                                </svg>
+                            </div>
+                            <span class="service-code">SVC-01</span>
+                        </div>
+                        <h3>Talent Sourcing &amp; Recruitment</h3>
+                        <p>Finding highly qualified professionals aligned with your technical and project requirements.</p>
+                        <div class="service-expand" hidden>
+                            <ul>
+                                <li>Targeted screening for CSV, CSA, CQV &amp; technical roles</li>
+                                <li>Technical &amp; regulatory-readiness vetting</li>
+                                <li>Curated shortlists matched to your project timeline</li>
+                            </ul>
+                        </div>
+                        <div class="service-actions">
+                            <button type="button" class="text-btn toggle-service-btn" aria-expanded="false">
+                                View scope <span aria-hidden="true">+</span>
+                            </button>
+                            <button type="button" class="pill-action select-service-btn"
+                                data-model="Talent Sourcing & Recruitment">
+                                Select Model &rarr;
+                            </button>
+                        </div>
                     </article>
 
-                    <article class="service-card">
+                    <article class="service-card spotlight-card" data-service="Dedicated Offshore Team Setup">
+                        <div class="service-top">
+                            <div class="service-icon" aria-hidden="true">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                                    <circle cx="9" cy="7" r="4" />
+                                    <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                                </svg>
+                            </div>
+                            <span class="service-code">SVC-02</span>
+                        </div>
                         <h3>Dedicated Offshore Team Setup</h3>
                         <p>Build scalable offshore teams tailored to your business objectives.</p>
+                        <div class="service-expand" hidden>
+                            <ul>
+                                <li>Full-time specialists integrated into your workflows</li>
+                                <li>Hyderabad-based operational infrastructure &amp; onboarding</li>
+                                <li>Scale team capacity up or down as roadmaps evolve</li>
+                            </ul>
+                        </div>
+                        <div class="service-actions">
+                            <button type="button" class="text-btn toggle-service-btn" aria-expanded="false">
+                                View scope <span aria-hidden="true">+</span>
+                            </button>
+                            <button type="button" class="pill-action select-service-btn"
+                                data-model="Dedicated Offshore Team Setup">
+                                Select Model &rarr;
+                            </button>
+                        </div>
                     </article>
 
-                    <article class="service-card">
-                        <h3>Payroll & Workforce Management</h3>
+                    <article class="service-card spotlight-card" data-service="Payroll & Workforce Management">
+                        <div class="service-top">
+                            <div class="service-icon" aria-hidden="true">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect width="18" height="14" x="3" y="5" rx="2" />
+                                    <path d="M3 10h18" />
+                                    <path d="M7 15h4" />
+                                </svg>
+                            </div>
+                            <span class="service-code">SVC-03</span>
+                        </div>
+                        <h3>Payroll &amp; Workforce Management</h3>
                         <p>We handle payroll, HR administration, contracts, and employee support.</p>
+                        <div class="service-expand" hidden>
+                            <ul>
+                                <li>Compliant Indian employment contracts &amp; statutory filings</li>
+                                <li>Accurate monthly payroll &amp; benefits administration</li>
+                                <li>Dedicated local HR point-of-contact for retention</li>
+                            </ul>
+                        </div>
+                        <div class="service-actions">
+                            <button type="button" class="text-btn toggle-service-btn" aria-expanded="false">
+                                View scope <span aria-hidden="true">+</span>
+                            </button>
+                            <button type="button" class="pill-action select-service-btn"
+                                data-model="Payroll & Workforce Management">
+                                Select Model &rarr;
+                            </button>
+                        </div>
                     </article>
 
-                    <article class="service-card">
+                    <article class="service-card spotlight-card" data-service="Project-Based Staffing">
+                        <div class="service-top">
+                            <div class="service-icon" aria-hidden="true">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 2v4" />
+                                    <path d="m16.2 7.8 2.9-2.9" />
+                                    <path d="M18 12h4" />
+                                    <path d="m16.2 16.2 2.9 2.9" />
+                                    <path d="M12 18v4" />
+                                    <path d="m4.9 19.1 2.9-2.9" />
+                                    <path d="M2 12h4" />
+                                    <path d="m4.9 4.9 2.9 2.9" />
+                                </svg>
+                            </div>
+                            <span class="service-code">SVC-04</span>
+                        </div>
                         <h3>Project-Based Staffing</h3>
                         <p>Flexible staffing for short-term and long-term technical engagements.</p>
+                        <div class="service-expand" hidden>
+                            <ul>
+                                <li>Rapid mobilization for audits, upgrades, or validation sprints</li>
+                                <li>Milestone-aligned engagement durations</li>
+                                <li>Seamless transition from short-term to extended support</li>
+                            </ul>
+                        </div>
+                        <div class="service-actions">
+                            <button type="button" class="text-btn toggle-service-btn" aria-expanded="false">
+                                View scope <span aria-hidden="true">+</span>
+                            </button>
+                            <button type="button" class="pill-action select-service-btn"
+                                data-model="Project-Based Staffing">
+                                Select Model &rarr;
+                            </button>
+                        </div>
                     </article>
-
                 </div>
             </div>
         </section>
 
-        <section id="expertise" class="expertise">
+        <!-- Interactive Project Expertise Section -->
+        <section id="expertise" class="section expertise-section reveal">
             <div class="container">
-                <h2>Project Expertise</h2>
+                <div class="section-header">
+                    <span class="eyebrow">Project Expertise</span>
+                    <h2>Specialized Talent Across Regulated &amp; Digital Domains</h2>
+                    <p class="section-subtitle">
+                        Click any domain below to inspect project deliverables, typical roles, and how our offshore
+                        specialists plug into global programs.
+                    </p>
+                </div>
 
-                <div class="expertise-grid">
+                <div class="expertise-explorer">
+                    <div class="expertise-tabs" role="tablist" aria-label="Project Expertise Domains">
+                        <button type="button" class="expertise-tab active" role="tab" aria-selected="true"
+                            data-domain="validation">
+                            <span class="exp-badge">CQV</span>
+                            <span class="exp-title">Validation</span>
+                        </button>
+                        <button type="button" class="expertise-tab" role="tab" aria-selected="false" data-domain="csv">
+                            <span class="exp-badge">GxP</span>
+                            <span class="exp-title">CSV</span>
+                        </button>
+                        <button type="button" class="expertise-tab" role="tab" aria-selected="false" data-domain="csa">
+                            <span class="exp-badge">RISK</span>
+                            <span class="exp-title">CSA</span>
+                        </button>
+                        <button type="button" class="expertise-tab" role="tab" aria-selected="false"
+                            data-domain="pharma">
+                            <span class="exp-badge">OPS</span>
+                            <span class="exp-title">Pharma Operations</span>
+                        </button>
+                        <button type="button" class="expertise-tab" role="tab" aria-selected="false"
+                            data-domain="digital">
+                            <span class="exp-badge">TECH</span>
+                            <span class="exp-title">Digital Transformation</span>
+                        </button>
+                    </div>
 
-                    <article class="expertise-item">
-                        <h3>Validation</h3>
-                        <p>Support for validation planning, execution, documentation, and lifecycle management.</p>
-                    </article>
-
-                    <article class="expertise-item">
-                        <h3>CSV</h3>
-                        <p>Specialized professionals supporting compliant computerized system validation projects.</p>
-                    </article>
-
-                    <article class="expertise-item">
-                        <h3>CSA</h3>
-                        <p>Modern risk-based software assurance aligned with evolving regulatory expectations.</p>
-                    </article>
-
-                    <article class="expertise-item">
-                        <h3>Pharma Operations</h3>
-                        <p>Skilled resources supporting pharmaceutical systems and compliance initiatives.</p>
-                    </article>
-
-                    <article class="expertise-item">
-                        <h3>Digital Transformation</h3>
-                        <p>Talent support for modernization, automation, and technology-driven improvement projects.</p>
-                    </article>
-
+                    <div class="expertise-panel" id="expertisePanel" aria-live="polite">
+                        <!-- Dynamically rendered by script.js -->
+                    </div>
                 </div>
             </div>
         </section>
 
-        <section id="careers" class="careers">
+        <!-- Interactive Offshore Team Configurator -->
+        <section id="builder" class="section builder-section reveal">
             <div class="container">
-                <h2>Careers</h2>
-                <p>
-                    We are always looking for talented professionals in life sciences,
-                    validation, compliance, and technical consulting.
-                </p>
+                <div class="section-header">
+                    <span class="eyebrow">Interactive Planner</span>
+                    <h2>Configure Your Offshore Engagement</h2>
+                    <p class="section-subtitle">
+                        Select your target domains, engagement model, and team scale to generate a ready-to-send
+                        workforce brief.
+                    </p>
+                </div>
 
-                <p>
-                    If you'd like to work on global projects with leading organizations,
-                    we'd love to hear from you.
-                </p>
+                <div class="builder-grid">
+                    <div class="builder-controls">
+                        <div class="control-group">
+                            <label class="control-label">1. Select Domain Expertise (pick one or more)</label>
+                            <div class="chip-group" id="builderDomains" role="group" aria-label="Select Domains">
+                                <button type="button" class="chip active" data-value="Validation & CQV"
+                                    aria-pressed="true">Validation &amp; CQV</button>
+                                <button type="button" class="chip" data-value="CSV" aria-pressed="false">CSV</button>
+                                <button type="button" class="chip" data-value="CSA" aria-pressed="false">CSA</button>
+                                <button type="button" class="chip" data-value="Pharma Operations"
+                                    aria-pressed="false">Pharma Operations</button>
+                                <button type="button" class="chip" data-value="Digital Transformation"
+                                    aria-pressed="false">Digital Transformation</button>
+                            </div>
+                        </div>
 
-                <a href="mailto:arvind@unbound-connect.com" class="career-button">
-                    Send Your Resume
-                </a>
+                        <div class="control-group">
+                            <label class="control-label" for="builderModel">2. Engagement Model</label>
+                            <div class="model-radio-grid" id="builderModels" role="radiogroup"
+                                aria-label="Engagement Model">
+                                <button type="button" class="model-option active" role="radio" aria-checked="true"
+                                    data-model="Dedicated Offshore Team Setup">
+                                    <strong>Dedicated Offshore Team</strong>
+                                    <span>Long-term embedded capacity</span>
+                                </button>
+                                <button type="button" class="model-option" role="radio" aria-checked="false"
+                                    data-model="Project-Based Staffing">
+                                    <strong>Project-Based Staffing</strong>
+                                    <span>Sprint or milestone delivery</span>
+                                </button>
+                                <button type="button" class="model-option" role="radio" aria-checked="false"
+                                    data-model="Talent Sourcing & Recruitment">
+                                    <strong>Talent Sourcing</strong>
+                                    <span>Targeted specialist hiring</span>
+                                </button>
+                                <button type="button" class="model-option" role="radio" aria-checked="false"
+                                    data-model="Payroll & Workforce Management">
+                                    <strong>Payroll &amp; Workforce Ops</strong>
+                                    <span>HR, contracts &amp; compliance</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="control-row">
+                            <div class="control-group">
+                                <div class="range-header">
+                                    <label class="control-label" for="teamSizeRange">3. Team Size</label>
+                                    <output class="range-badge" id="teamSizeOutput" for="teamSizeRange">5 Specialists</output>
+                                </div>
+                                <input type="range" id="teamSizeRange" min="1" max="25" value="5" class="range-slider">
+                                <div class="range-ticks" aria-hidden="true">
+                                    <span>1</span><span>5</span><span>10</span><span>15</span><span>25+</span>
+                                </div>
+                            </div>
+
+                            <div class="control-group">
+                                <label class="control-label" for="durationSelect">4. Engagement Horizon</label>
+                                <select id="durationSelect" class="modern-select">
+                                    <option value="Short-term (1–3 Months)">Short-term (1–3 Months)</option>
+                                    <option value="Medium-term (3–12 Months)" selected>Medium-term (3–12 Months)</option>
+                                    <option value="Long-term / Ongoing (12+ Months)">Long-term / Ongoing (12+ Months)</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <aside class="builder-summary" aria-label="Engagement Summary">
+                        <div class="summary-header">
+                            <span class="summary-badge">Live Brief</span>
+                            <h3>Your Custom Workforce Plan</h3>
+                        </div>
+
+                        <dl class="summary-list">
+                            <div>
+                                <dt>Domains</dt>
+                                <dd id="summaryDomains">Validation &amp; CQV</dd>
+                            </div>
+                            <div>
+                                <dt>Engagement Model</dt>
+                                <dd id="summaryModel">Dedicated Offshore Team Setup</dd>
+                            </div>
+                            <div>
+                                <dt>Team Capacity</dt>
+                                <dd id="summarySize">5 Specialists</dd>
+                            </div>
+                            <div>
+                                <dt>Timeline</dt>
+                                <dd id="summaryDuration">Medium-term (3–12 Months)</dd>
+                            </div>
+                            <div>
+                                <dt>Included Operations</dt>
+                                <dd id="summaryOps">Sourcing, onboarding, Indian payroll, HR compliance &amp; retention support</dd>
+                            </div>
+                        </dl>
+
+                        <div class="summary-actions">
+                            <button type="button" class="btn btn-primary full-width" id="applyToContactBtn">
+                                Pre-fill Contact Inquiry &darr;
+                            </button>
+                            <button type="button" class="btn btn-outline full-width" id="copyBriefBtn">
+                                Copy Brief to Clipboard
+                            </button>
+                        </div>
+                    </aside>
+                </div>
             </div>
         </section>
 
-        <footer id="contact" class="contact">
+        <!-- Interactive Careers Section -->
+        <section id="careers" class="section careers-section reveal">
             <div class="container">
-                <h2>Contact Us</h2>
+                <div class="careers-card">
+                    <div class="careers-content">
+                        <span class="eyebrow">Careers</span>
+                        <h2>Build Global Projects From India</h2>
+                        <p>
+                            We are always looking for talented professionals in life sciences,
+                            validation, compliance, and technical consulting. If you'd like to work on
+                            global projects with leading organizations, we'd love to hear from you.
+                        </p>
 
-                <address>
-                    <p><strong>Email:</strong> <a
-                            href="mailto:arvind@unbound-connect.com">arvind@unbound-connect.com</a></p>
-                    <p><strong>Phone:</strong> <a href="tel:+916303388916">+91 6303388916</a></p>
-                    <p><strong>Location:</strong> Hyderabad, India</p>
-                </address>
+                        <div class="career-selector">
+                            <span class="control-label">Select your primary track to customize your application:</span>
+                            <div class="chip-group" id="careerTrackGroup">
+                                <button type="button" class="chip active" data-track="Validation / CQV"
+                                    aria-pressed="true">Validation / CQV</button>
+                                <button type="button" class="chip" data-track="Computer System Validation (CSV)"
+                                    aria-pressed="false">CSV</button>
+                                <button type="button" class="chip" data-track="Computer Software Assurance (CSA)"
+                                    aria-pressed="false">CSA</button>
+                                <button type="button" class="chip" data-track="Pharma Operations & Compliance"
+                                    aria-pressed="false">Pharma Ops</button>
+                                <button type="button" class="chip" data-track="Digital Transformation & Tech"
+                                    aria-pressed="false">Digital Transformation</button>
+                            </div>
+                        </div>
 
-                <p>
-                    <strong>LinkedIn:</strong>
-                    <a href="https://www.linkedin.com/company/unbound-connect/" target="_blank">
-                        Visit our LinkedIn
-                    </a>
-                </p>
+                        <div class="careers-actions">
+                            <a href="mailto:arvind@unbound-connect.com?subject=Resume%20Submission%20-%20Validation%20%2F%20CQV"
+                                class="btn btn-primary" id="careerMailtoBtn">
+                                Send Your Resume
+                            </a>
+                            <button type="button" class="btn btn-outline copy-btn"
+                                data-copy="arvind@unbound-connect.com" data-label="Email">
+                                Copy arvind@unbound-connect.com
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Contact & Footer Section -->
+        <footer id="contact" class="section contact-section reveal">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <span class="eyebrow">Contact Us</span>
+                        <h2>Start Your Offshore Engagement</h2>
+                        <p class="contact-lead">
+                            Connect directly with our leadership team in Hyderabad to discuss your staffing,
+                            validation, or dedicated offshore team requirements.
+                        </p>
+
+                        <address class="contact-cards">
+                            <div class="contact-item">
+                                <div class="contact-item-main">
+                                    <span class="contact-label">Email</span>
+                                    <a href="mailto:arvind@unbound-connect.com">arvind@unbound-connect.com</a>
+                                </div>
+                                <button type="button" class="icon-copy-btn copy-btn"
+                                    data-copy="arvind@unbound-connect.com" data-label="Email"
+                                    aria-label="Copy email address">
+                                    Copy
+                                </button>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-item-main">
+                                    <span class="contact-label">Phone</span>
+                                    <a href="tel:+916303388916">+91 6303388916</a>
+                                </div>
+                                <button type="button" class="icon-copy-btn copy-btn" data-copy="+91 6303388916"
+                                    data-label="Phone number" aria-label="Copy phone number">
+                                    Copy
+                                </button>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-item-main">
+                                    <span class="contact-label">Location</span>
+                                    <span>Hyderabad, India</span>
+                                </div>
+                                <span class="tz-pill" id="istClock">IST</span>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-item-main">
+                                    <span class="contact-label">LinkedIn</span>
+                                    <a href="https://www.linkedin.com/company/unbound-connect/" target="_blank"
+                                        rel="noopener noreferrer">
+                                        linkedin.com/company/unbound-connect &nearr;
+                                    </a>
+                                </div>
+                            </div>
+                        </address>
+                    </div>
+
+                    <form class="contact-form" id="inquiryForm" novalidate>
+                        <h3>Compose Quick Inquiry</h3>
+                        <div class="form-row">
+                            <div class="field">
+                                <label for="inquiryName">Your Name</label>
+                                <input type="text" id="inquiryName" name="name" placeholder="Jane Doe" required>
+                            </div>
+                            <div class="field">
+                                <label for="inquiryOrg">Organization</label>
+                                <input type="text" id="inquiryOrg" name="organization" placeholder="BioTech Global">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="field">
+                                <label for="inquiryEmail">Work Email</label>
+                                <input type="email" id="inquiryEmail" name="email" placeholder="jane@company.com"
+                                    required>
+                            </div>
+                            <div class="field">
+                                <label for="inquiryModel">Engagement Model</label>
+                                <select id="inquiryModel" name="model">
+                                    <option value="Dedicated Offshore Team Setup">Dedicated Offshore Team Setup</option>
+                                    <option value="Talent Sourcing & Recruitment">Talent Sourcing &amp; Recruitment</option>
+                                    <option value="Payroll & Workforce Management">Payroll &amp; Workforce Management</option>
+                                    <option value="Project-Based Staffing">Project-Based Staffing</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="inquiryMessage">Project / Staffing Details</label>
+                            <textarea id="inquiryMessage" name="message" rows="4"
+                                placeholder="Tell us about your domain needs (Validation, CSV, CSA, Pharma Ops, Digital Transformation), timeline, and team size..."
+                                required></textarea>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary full-width">
+                                Open Pre-filled Email Inquiry
+                            </button>
+                            <p class="form-note" id="formStatus" aria-live="polite">
+                                Opens your default email client addressed to arvind@unbound-connect.com.
+                            </p>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="footer-bottom">
+                    <p>&copy; 2026 Unbound Connect OPC Private Limited. All rights reserved.</p>
+                    <a href="#top" class="footer-top-link">Back to top &uarr;</a>
+                </div>
             </div>
         </footer>
+    </main>
 
-        <script>
-            const menuToggle = document.getElementById('menuToggle');
-            const navMenu = document.getElementById('navMenu');
-            const navLinks = navMenu.querySelectorAll('a');
+    <button type="button" class="back-to-top" id="backToTop" aria-label="Scroll back to top" hidden>
+        &uarr;
+    </button>
 
-            menuToggle.addEventListener('click', () => {
-                const expanded = menuToggle.getAttribute('aria-expanded') === 'true' || false;
-                menuToggle.setAttribute('aria-expanded', !expanded);
-                menuToggle.classList.toggle('active');
-                navMenu.classList.toggle('active');
-                document.body.classList.toggle('no-scroll');
-            });
-
-            navLinks.forEach(link => {
-                link.addEventListener('click', () => {
-                    menuToggle.setAttribute('aria-expanded', 'false');
-                    menuToggle.classList.remove('active');
-                    navMenu.classList.remove('active');
-                    document.body.classList.remove('no-scroll');
-                });
-            });
-        </script>
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 </body>
 
 </html>

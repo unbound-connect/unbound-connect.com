@@ -20,15 +20,17 @@ Unbound Connect OPC Private Limited is a specialized offshore workforce solution
 - Project-based Staffing
 
 ## Features
-* **Responsive Single-Page Design:** Smooth-scrolling layout optimized for readability.
-* **Services Showcase:** Highlights core offerings including talent sourcing, offshore team setup, payroll, and project-based staffing.
-* **Domain Expertise Section:** Details specializations in Validation, CSV, CSA, Pharma Operations, and Digital Transformation.
-* **Careers Section:** Provides a direct `mailto:` link for prospective talent to submit their resumes.
-* **Contact Information:** Includes direct contact channels (email, phone, location) and LinkedIn integration.
+* **Modern Interactive Single-Page Design:** Sticky glassmorphic navigation with scroll-progress indicator, active section spy, smooth-scrolling, and scroll-reveal animations.
+* **Interactive Hero Canvas & Preview Console:** Dynamic node-network background and interactive tab console highlighting Life Sciences, Offshore Ops, and Compliance.
+* **Engagement Lifecycle Explorer:** 4-stage interactive stepper detailing sourcing, onboarding, payroll/compliance, and ongoing support.
+* **Interactive Services & Domain Expertise Explorer:** Spotlight service cards with expandable scopes and an interactive domain inspector for Validation/CQV, CSV, CSA, Pharma Operations, and Digital Transformation.
+* **Offshore Team Configurator:** Live workforce brief builder allowing prospective clients to select domains, engagement model, team size, and timeline, then pre-fill the inquiry form or copy the brief.
+* **Tailored Careers & Quick Inquiry Composer:** Role-specific resume submission links, one-click contact copying, live IST time indicator, and pre-filled `mailto:` inquiry drafting.
 
 ## Technologies Used
 * HTML5
 * CSS3
+* Vanilla JavaScript (ES6+)
 * GitHub Pages (Deployment & Hosting)
 
 ## Project Structure
@@ -39,6 +41,7 @@ Unbound Connect OPC Private Limited is a specialized offshore workforce solution
 ├── CNAME
 ├── index.html
 ├── README.md
+├── script.js
 └── style.css
 ```
 
